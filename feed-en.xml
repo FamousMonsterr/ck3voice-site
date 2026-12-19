@@ -6,11 +6,25 @@
 <atom:link href="https://famousmonsterr.github.io/ck3voice-site/feed-en.xml" rel="self" type="application/rss+xml"/>
 <description>Crusader Kings III shows thousands of event windows, and not one spoken word in them. This project plans to read them aloud, starting in Russian.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:58:35 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:07:18 +0000</lastBuildDate>
 <generator>FamousMonsterr site builder</generator>
 <category>game:ck3</category>
 <category>ai-generated</category>
 <category>fan-mod</category>
+<item>
+<title>What we know about Crusader Kings III</title>
+<link>https://famousmonsterr.github.io/ck3voice-site/#post-what-we-know-en</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/ck3/what-we-know/en</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>en</dc:language>
+<category>game:ck3</category>
+<category>lang:en</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>Courts speak through thousands of event windows, and the only sounds are laughs, sighs and shouts. There is no official speech in any of the eight official languages, Russian among them. Fans have written utilities that read the screen aloud with a synthetic voice on a hot key, but there is no recorded voice-over. The difficulty is not limited to engineering. Many lines are assembled at play time from names and titles, so a line recorded in advance will not fit every character. A mod that changes the game&amp;#x27;s scripts changes its checksum as well, so in multiplayer every player would need the same mod. Since patch 1.9 achievements keep working with mods. That is why this project waits for the second wave, and for a solution that leaves the game&amp;#x27;s files alone.</description>
+<content:encoded><![CDATA[<p>Courts speak through thousands of event windows, and the only sounds are laughs, sighs and shouts. There is no official speech in any of the eight official languages, Russian among them. Fans have written utilities that read the screen aloud with a synthetic voice on a hot key, but there is no recorded voice-over. The difficulty is not limited to engineering. Many lines are assembled at play time from names and titles, so a line recorded in advance will not fit every character. A mod that changes the game&#x27;s scripts changes its checksum as well, so in multiplayer every player would need the same mod. Since patch 1.9 achievements keep working with mods. That is why this project waits for the second wave, and for a solution that leaves the game&#x27;s files alone.</p>]]></content:encoded>
+</item>
 <item>
 <title>Project page opened</title>
 <link>https://famousmonsterr.github.io/ck3voice-site/#post-page-opened-en</link>

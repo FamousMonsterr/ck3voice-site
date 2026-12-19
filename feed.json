@@ -18,6 +18,21 @@
  ],
  "items": [
   {
+   "id": "https://famousmonsterr.github.io/ck3/what-we-know/ru",
+   "url": "https://famousmonsterr.github.io/ck3voice-site/#post-what-we-know-ru",
+   "title": "Что известно о Crusader Kings III",
+   "language": "ru",
+   "content_html": "<p>Дворы говорят тысячами окон событий, а из звуков есть только смех, вздохи и крики. Официальной речи нет ни на одном из восьми официальных языков, русский среди них. Фанаты написали утилиты, которые по горячей клавише зачитывают экран синтетическим голосом, но записанной озвучки не существует. Сложность не ограничивается техникой. Многие реплики собираются прямо во время игры из имён и титулов, поэтому заранее записанная фраза подойдёт не каждому персонажу. Мод, который меняет скрипты игры, меняет и контрольную сумму, а значит, в мультиплеере он должен стоять у всех игроков. С патча 1.9 достижения работают с модами. Поэтому проект ждёт второй волны и решения, которое не трогает файлы игры.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:ck3",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
    "id": "https://famousmonsterr.github.io/ck3/page-opened/ru",
    "url": "https://famousmonsterr.github.io/ck3voice-site/#post-page-opened-ru",
    "title": "Открылась страница проекта",
@@ -27,6 +42,21 @@
    "tags": [
     "game:ck3",
     "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/ck3/what-we-know/en",
+   "url": "https://famousmonsterr.github.io/ck3voice-site/#post-what-we-know-en",
+   "title": "What we know about Crusader Kings III",
+   "language": "en",
+   "content_html": "<p>Courts speak through thousands of event windows, and the only sounds are laughs, sighs and shouts. There is no official speech in any of the eight official languages, Russian among them. Fans have written utilities that read the screen aloud with a synthetic voice on a hot key, but there is no recorded voice-over. The difficulty is not limited to engineering. Many lines are assembled at play time from names and titles, so a line recorded in advance will not fit every character. A mod that changes the game&#x27;s scripts changes its checksum as well, so in multiplayer every player would need the same mod. Since patch 1.9 achievements keep working with mods. That is why this project waits for the second wave, and for a solution that leaves the game&#x27;s files alone.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:ck3",
+    "lang:en",
     "type:status",
     "ai-generated",
     "fan-mod"
