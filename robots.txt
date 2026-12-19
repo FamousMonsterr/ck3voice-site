@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://famousmonsterr.github.io/ck3voice-site/sitemap.xml
