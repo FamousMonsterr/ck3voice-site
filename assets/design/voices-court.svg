@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Виньетка раздела «Голоса»: сводчатая галерея двора с витражным окном, настенными свечами, раскрытой летописью и четырьмя геральдическими щитками речи. -->
+  <g stroke="#241915" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- тёплая галерея -->
+    <rect width="800" height="500" fill="#efe3ca" stroke="none"/>
+    <!-- три стрельчатые арки -->
+    <path d="M40 420 V192 Q40 94 160 72 Q280 94 280 192 V420 Z" fill="#e5d5b4" stroke="#c9a356" stroke-width="2.4"/>
+    <path d="M280 420 V168 Q280 56 400 30 Q520 56 520 168 V420 Z" fill="#f5eedc" stroke="#c9a356" stroke-width="2.6"/>
+    <path d="M520 420 V192 Q520 94 640 72 Q760 94 760 192 V420 Z" fill="#e5d5b4" stroke="#c9a356" stroke-width="2.4"/>
+
+    <!-- витражное окно-роза в центральной арке -->
+    <circle cx="400" cy="146" r="46" fill="#2b4c6f"/>
+    <circle cx="400" cy="146" r="32" fill="#e5ecf4" stroke="#dfb152" stroke-width="3"/>
+    <circle cx="400" cy="146" r="14" fill="#9b1d26"/>
+    <line x1="400" y1="100" x2="400" y2="192" stroke="#dfb152" stroke-width="2.4"/>
+    <line x1="354" y1="146" x2="446" y2="146" stroke="#dfb152" stroke-width="2.4"/>
+
+    <!-- две симметричные настенные свечи -->
+    <g>
+      <circle cx="236" cy="214" r="44" fill="#e8b658" opacity="0.2" stroke="none"/>
+      <rect x="228" y="218" width="16" height="36" rx="3" fill="#fbf7ec"/>
+      <path d="M222 254 H250 L246 266 H226 Z" fill="#b88728"/>
+      <path d="M236 188 C244 200 245 212 236 218 C227 212 228 200 236 188 Z" fill="#dfb152" stroke="#9b1d26" stroke-width="1.8"/>
+    </g>
+    <g>
+      <circle cx="564" cy="214" r="44" fill="#e8b658" opacity="0.2" stroke="none"/>
+      <rect x="556" y="218" width="16" height="36" rx="3" fill="#fbf7ec"/>
+      <path d="M550 254 H578 L574 266 H554 Z" fill="#b88728"/>
+      <path d="M564 188 C572 200 573 212 564 218 C555 212 556 200 564 188 Z" fill="#dfb152" stroke="#9b1d26" stroke-width="1.8"/>
+    </g>
+
+    <!-- каменный пол -->
+    <rect x="0" y="388" width="800" height="112" fill="#d8c6a6" stroke="none"/>
+    <line x1="0" y1="388" x2="800" y2="388" stroke="#241915" stroke-width="3"/>
+
+    <!-- четыре симметричных геральдических речевых щитка -->
+    <!-- 1. Рассказчик (киноварный щиток со звуковой волной) -->
+    <g transform="translate(88, 250)">
+      <path d="M0 0 H116 V52 C116 78 82 96 58 104 C34 96 0 78 0 52 Z" fill="#fbf7ec" stroke="#9b1d26" stroke-width="3.2"/>
+      <path d="M24 46 V58 M40 34 V70 M56 26 V78 M72 34 V70 M88 44 V60" stroke="#9b1d26" stroke-width="5"/>
+    </g>
+
+    <!-- 2. Имена и титулы (золотой щиток с короной) -->
+    <g transform="translate(248, 212)">
+      <path d="M0 0 H116 V52 C116 78 82 96 58 104 C34 96 0 78 0 52 Z" fill="#f7eed6" stroke="#b88728" stroke-width="3.2"/>
+      <path d="M28 66 H88 L94 38 L72 52 L58 28 L44 52 L22 38 Z" fill="#dfb152" stroke="#241915" stroke-width="2.4"/>
+      <rect x="28" y="72" width="60" height="8" rx="3" fill="#9b1d26" stroke="#241915" stroke-width="2"/>
+    </g>
+
+    <!-- 3. «Железная рука» и контрольная сумма (ультрамариновый щиток с замком-печаткой) -->
+    <g transform="translate(436, 212)">
+      <path d="M0 0 H116 V52 C116 78 82 96 58 104 C34 96 0 78 0 52 Z" fill="#e5ecf4" stroke="#2b4c6f" stroke-width="3.2"/>
+      <path d="M40 48 V36 A18 18 0 0 1 76 36 V48" fill="none" stroke="#2b4c6f" stroke-width="5"/>
+      <rect x="30" y="46" width="56" height="34" rx="6" fill="#2b4c6f"/>
+      <circle cx="58" cy="61" r="5" fill="#dfb152" stroke="none"/>
+      <path d="M58 65 V73" stroke="#dfb152" stroke-width="3"/>
+    </g>
+
+    <!-- 4. Восемь языков текста (зелёный щиток с сеткой 4x2) -->
+    <g transform="translate(596, 250)">
+      <path d="M0 0 H116 V52 C116 78 82 96 58 104 C34 96 0 78 0 52 Z" fill="#e6efe6" stroke="#436147" stroke-width="3.2"/>
+      <rect x="24" y="28" width="14" height="16" rx="2" fill="#9b1d26" stroke="#241915" stroke-width="1.8"/>
+      <rect x="43" y="28" width="14" height="16" rx="2" fill="#436147" stroke="#241915" stroke-width="1.8"/>
+      <rect x="62" y="28" width="14" height="16" rx="2" fill="#436147" stroke="#241915" stroke-width="1.8"/>
+      <rect x="81" y="28" width="14" height="16" rx="2" fill="#436147" stroke="#241915" stroke-width="1.8"/>
+      <rect x="24" y="50" width="14" height="16" rx="2" fill="#2b4c6f" stroke="#241915" stroke-width="1.8"/>
+      <rect x="43" y="50" width="14" height="16" rx="2" fill="#2b4c6f" stroke="#241915" stroke-width="1.8"/>
+      <rect x="62" y="50" width="14" height="16" rx="2" fill="#b88728" stroke="#241915" stroke-width="1.8"/>
+      <rect x="81" y="50" width="14" height="16" rx="2" fill="#b88728" stroke="#241915" stroke-width="1.8"/>
+    </g>
+
+    <!-- раскрытая летопись по центру внизу -->
+    <g transform="translate(260, 358)">
+      <!-- кожаный переплёт -->
+      <path d="M-8 14 H288 L302 98 H-22 Z" fill="#78131b"/>
+      <!-- левая и правая страницы -->
+      <path d="M6 20 Q72 2 140 20 V90 Q72 72 6 90 Z" fill="#fbf7ec"/>
+      <path d="M274 20 Q208 2 140 20 V90 Q208 72 274 90 Z" fill="#fbf7ec"/>
+      <path d="M28 40 H116 M28 56 H104 M28 72 H112" stroke="#4e3b31" stroke-width="3.6"/>
+      <path d="M164 40 H252 M164 56 H240 M164 72 H248" stroke="#4e3b31" stroke-width="3.6"/>
+      <!-- закладка -->
+      <polygon points="134,20 146,20 146,112 140,104 134,112" fill="#dfb152" stroke="#241915" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

@@ -52,6 +52,30 @@ The list of games slides out from the right edge of the page.
 
 ## Common questions
 
+### Will the voice-over be free?
+
+Yes. Finished voice packs will come out free for everyone. The studio fundraiser is open on Boosty with a dedicated goal for this project, and a subscription is support only with no closed builds or early access.
+
+### Is this an official voice-over?
+
+No. This is an unofficial fan project made by one person together with an AI agent, not connected with the makers or publishers of the game.
+
+### Are real actors' voices used or cloned?
+
+No. Every voice will be synthesized from written descriptions. No real actor's voice is used or cloned.
+
+### Why not pre-record every line in advance?
+
+Many event texts mix in names and titles created during play, so a single pre-recorded phrase will not fit every character. Static texts are planned for a narrator voice, while dynamic lines will be read by a speech engine on the player's own computer.
+
+### What about Ironman, achievements and checksum?
+
+A mod that alters scripts changes the checksum, so everyone in multiplayer would need the same mod. Since patch 1.9 achievements keep working with mods, and a design goal here is to leave the game's files and Ironman saves untouched.
+
+### When will it be released and what is in the pack?
+
+There is no release date yet. News appears here and in the RSS and JSON feeds as work progresses. The finished pack will contain no files of the game.
+
 ### Does Crusader Kings III have voice acting?
 
 No. The game shows thousands of event windows, and not one spoken word in them. It has 8 official languages, Russian among them. Only screen-reading utilities exist today. No mod voices the events.
@@ -59,30 +83,6 @@ No. The game shows thousands of event windows, and not one spoken word in them. 
 ### Is there a Russian voice-over mod for Crusader Kings III?
 
 Not yet. FamousMonsterr plans a narrator's voice for the static texts first. Event texts mix in names and titles created during play, so those lines will be spoken by a speech engine on the player's own computer.
-
-### Is the voice-over free?
-
-Yes. Episodes come out free for everyone. A subscription on Boosty is support only, with no closed materials and no early access.
-
-### Are real actors' voices used?
-
-No. Every voice is synthesized from a written description of a character. No actor's voice is used or cloned.
-
-### Is this an official voice-over?
-
-No. It is an unofficial fan project, not connected with the makers or the publisher of the game. The mod adds itself to your own copy of the game and contains no game files.
-
-### When will it be released?
-
-There is no date yet. Episodes come out when they are ready. News appears on this page and in the RSS feed.
-
-### How can I support it?
-
-With a small donation on Boosty; the fundraiser is already open. The money pays for new languages and the next games. A link to this page, sent to someone who plays, helps too.
-
-### How do I follow the project?
-
-Subscribe to the RSS feed. Every post carries tags for the game, the language and the type of post, so a reader can show one game or one language only.
 
 ## Pages
 

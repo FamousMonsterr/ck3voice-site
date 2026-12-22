@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Виньетка раздела «Демо»: стол скриптория с пюпитром, раскрытым окном события, сургучной печатью, свечой, чернильницей с пером и звуковыми дугами. -->
+  <g stroke="#241915" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- тёплый фон скриптория -->
+    <rect width="800" height="500" fill="#efe3ca" stroke="none"/>
+    <path d="M0 0 H800 V318 H0 Z" fill="#e6d6b5" stroke="none"/>
+    <!-- тонкая стрельчатая ниша на задней стене -->
+    <path d="M168 318 V152 Q168 48 400 26 Q632 48 632 152 V318 Z" fill="#f5eedc" stroke="#c9a356" stroke-width="2.5"/>
+    <path d="M188 318 V158 Q188 68 400 46 Q612 68 612 158 V318" fill="none" stroke="#c9888a" stroke-width="1.6"/>
+    <!-- вертикальная графья -->
+    <line x1="400" y1="26" x2="400" y2="96" stroke="#c9a356" stroke-width="1.6" stroke-dasharray="6 6"/>
+
+    <!-- свечное ореольное свечение слева -->
+    <circle cx="146" cy="214" r="142" fill="#e8b658" opacity="0.16" stroke="none"/>
+    <circle cx="146" cy="214" r="88" fill="#dfb152" opacity="0.2" stroke="none"/>
+
+    <!-- деревянный стол скриптория -->
+    <polygon points="0,316 800,316 800,500 0,500" fill="#5e4333" stroke="none"/>
+    <rect x="0" y="316" width="800" height="16" fill="#7d5c45"/>
+    <line x1="0" y1="364" x2="800" y2="364" stroke="#473124" stroke-width="2"/>
+    <line x1="0" y1="426" x2="800" y2="426" stroke="#473124" stroke-width="2"/>
+
+    <!-- подсвечник и восковая свеча слева -->
+    <g>
+      <!-- ручка подсвечника -->
+      <path d="M108 320 C84 320 76 296 98 292" fill="none" stroke="#b88728" stroke-width="6"/>
+      <path d="M108 320 C84 320 76 296 98 292" fill="none" stroke="#241915" stroke-width="2.2"/>
+      <!-- блюдце и ножка -->
+      <ellipse cx="146" cy="336" rx="46" ry="12" fill="#b88728"/>
+      <path d="M128 334 L134 294 H158 L164 334 Z" fill="#dfb152"/>
+      <ellipse cx="146" cy="294" rx="22" ry="7" fill="#c9a356"/>
+      <!-- сама свеча -->
+      <rect x="132" y="232" width="28" height="62" rx="4" fill="#fbf7ec"/>
+      <path d="M132 246 q7 12 4 24" fill="none" stroke="#d1bfa0" stroke-width="3"/>
+      <path d="M160 242 q-6 10 -3 18" fill="none" stroke="#d1bfa0" stroke-width="2.5"/>
+      <!-- фитиль и пламя -->
+      <line x1="146" y1="232" x2="146" y2="220" stroke="#241915" stroke-width="3"/>
+      <path d="M146 178 C158 198 160 216 146 224 C132 216 134 198 146 178 Z" fill="#dfb152" stroke="#9b1d26" stroke-width="2"/>
+      <path d="M146 196 C152 206 153 215 146 219 C139 215 140 206 146 196 Z" fill="#fbf7ec" stroke="none"/>
+    </g>
+
+    <!-- деревянный пюпитр по центру-правее -->
+    <polygon points="244,352 558,352 544,386 258,386" fill="#473124"/>
+    <polygon points="262,158 540,158 564,352 238,352" fill="#7d5c45"/>
+    <rect x="234" y="346" width="334" height="14" rx="4" fill="#684a36"/>
+
+    <!-- раскрытый пергаментный лист события на пюпитре -->
+    <g>
+      <polygon points="282,126 520,126 538,340 264,340" fill="#fbf7ec" stroke="#241915" stroke-width="3"/>
+      <!-- двойная рамка иллюминации -->
+      <polygon points="294,140 508,140 524,326 278,326" fill="none" stroke="#c9a356" stroke-width="2"/>
+      <polygon points="300,146 502,146 517,320 285,320" fill="none" stroke="#9b1d26" stroke-width="1.4"/>
+      <!-- верхняя гербовая корона-марка -->
+      <path d="M380 172 H422 L428 156 L412 164 L401 150 L390 164 L374 156 Z" fill="#dfb152" stroke="#241915" stroke-width="2.2"/>
+      <!-- буквица слева (декоративный квадрат с цветком, без букв) -->
+      <rect x="308" y="188" width="44" height="44" rx="4" fill="#9b1d26" stroke="#241915" stroke-width="2.2"/>
+      <polygon points="330,196 340,210 330,224 320,210" fill="#dfb152" stroke="none"/>
+      <circle cx="330" cy="210" r="4" fill="#fbf7ec" stroke="none"/>
+      <!-- строки летописи -->
+      <path d="M364 196 H490 M364 212 H478 M364 228 H494 M308 248 H492 M308 264 H466 M308 280 H482" stroke="#4e3b31" stroke-width="4.2"/>
+      <!-- декоративные цветные метки по углам -->
+      <rect x="291" y="137" width="7" height="7" fill="#9b1d26" stroke="none"/>
+      <rect x="504" y="137" width="7" height="7" fill="#9b1d26" stroke="none"/>
+      <rect x="275" y="322" width="7" height="7" fill="#9b1d26" stroke="none"/>
+      <rect x="520" y="322" width="7" height="7" fill="#9b1d26" stroke="none"/>
+      <!-- алые ленты и сургучная печать внизу листа -->
+      <polygon points="392,312 376,376 392,366 402,378 404,316" fill="#9b1d26" stroke="#241915" stroke-width="2.2"/>
+      <polygon points="410,312 426,376 410,366 400,378 398,316" fill="#78131b" stroke="#241915" stroke-width="2.2"/>
+      <circle cx="401" cy="308" r="22" fill="#9b1d26" stroke="#241915" stroke-width="2.6"/>
+      <circle cx="401" cy="308" r="14" fill="none" stroke="#e8b658" stroke-width="1.6" stroke-dasharray="3 3"/>
+      <polygon points="401,298 409,308 401,318 393,308" fill="#dfb152" stroke="#241915" stroke-width="1.5"/>
+    </g>
+
+    <!-- чернильница и гусиное перо справа на столе -->
+    <g>
+      <path d="M636 336 H684 L676 376 H644 Z" fill="#2b4c6f"/>
+      <rect x="646" y="324" width="28" height="12" rx="3" fill="#b88728"/>
+      <ellipse cx="660" cy="324" rx="14" ry="4" fill="#241915"/>
+      <!-- перо -->
+      <path d="M660 326 C672 286 704 236 742 206 C734 252 708 292 670 318" fill="#fbf7ec"/>
+      <path d="M660 326 C678 286 706 242 742 206" fill="none" stroke="#4e3b31" stroke-width="2.2"/>
+      <path d="M688 264 L700 268 M702 246 L714 250" stroke="#c9a356" stroke-width="1.8"/>
+    </g>
+
+    <!-- звуковые дуги справа от окна события -->
+    <g fill="none" stroke-width="5">
+      <path d="M558 192 a48 48 0 0 1 0 68" stroke="#9b1d26"/>
+      <path d="M590 166 a84 84 0 0 1 0 120" stroke="#b88728"/>
+      <path d="M622 140 a120 120 0 0 1 0 172" stroke="#2b4c6f" opacity="0.72"/>
+    </g>
+
+    <!-- нижний декоративный кант листа на столе -->
+    <path d="M128 430 H672" stroke="#c9a356" stroke-width="1.8" opacity="0.6"/>
+    <polygon points="400,422 410,430 400,438 390,430" fill="#dfb152" stroke="#241915" stroke-width="2"/>
+  </g>
+</svg>
